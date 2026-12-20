@@ -1,0 +1,4 @@
+VCD info: dumpfile build/aes_final_formal_model.vcd opened for output.
+RESET ABORT PASS
+AES KAT PASS: 130 vectors
+build/aes_final_formal_model_tb.sv:112: $finish called at 85650000 (1ps)

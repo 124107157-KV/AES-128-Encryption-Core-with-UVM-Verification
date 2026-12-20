@@ -1,0 +1,8 @@
+# Preserve original verification evidence
+reports/** -text
+
+# Preserve CSV bytes and accept CRLF line endings
+*.csv -text whitespace=cr-at-eol
+
+# Preserve formatting in generated verification logs
+reports/**/*.log whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

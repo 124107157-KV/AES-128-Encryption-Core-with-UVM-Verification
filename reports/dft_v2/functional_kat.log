@@ -1,0 +1,3 @@
+RESET ABORT PASS
+AES KAT PASS: 130 vectors
+build/dft/aes_dft_kat.sv:110: $finish called at 85650000 (1ps)

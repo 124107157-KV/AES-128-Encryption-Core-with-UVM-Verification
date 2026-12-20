@@ -1,0 +1,10 @@
+{
+  "cell_types": 57,
+  "combinational_cells": 3705,
+  "patterns": 128,
+  "faults": 26532,
+  "detected": 26417,
+  "undetected": 115,
+  "raw_fault_coverage_percent": 99.56656113372532,
+  "fault_free_verilog_replay": "PASS"
+}

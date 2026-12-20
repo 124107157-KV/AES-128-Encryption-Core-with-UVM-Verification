@@ -1,0 +1,18 @@
+{
+    "DESIGN_NAME": "aes",
+    "VERILOG_FILES": [
+        "dir::design/design.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 50.0,
+    "FP_CORE_UTIL": 40,
+    "RUN_EQY": true,
+    "RUN_LVS": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_KLAYOUT_DRC": true,
+    "CELL_VERILOG_MODELS": [
+        "/foss/pdks/ciel/sky130/versions/18519922fbe66f4bb44388c662ab9bb1daa19f53/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v",
+        "/foss/pdks/ciel/sky130/versions/18519922fbe66f4bb44388c662ab9bb1daa19f53/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+    ],
+    "EQY_SCRIPT": "dir::formal/aes_normalized.eqy"
+}

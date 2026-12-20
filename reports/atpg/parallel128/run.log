@@ -1,0 +1,26 @@
+CELL TRUTH TABLE VALIDATION PASS: 57 cell types
+NETLIST TOPOLOGICAL VALIDATION PASS: 3705 cells
+Total fault sites: 13266
+Total SA0/SA1 faults: 26532
+Patterns   16/128 | Detected 22884/26532 | Coverage 86.2506%
+Patterns   32/128 | Detected 25522/26532 | Coverage 96.1933%
+Patterns   48/128 | Detected 25966/26532 | Coverage 97.8667%
+Patterns   64/128 | Detected 26149/26532 | Coverage 98.5565%
+Patterns   80/128 | Detected 26293/26532 | Coverage 99.0992%
+Patterns   96/128 | Detected 26348/26532 | Coverage 99.3065%
+Patterns  112/128 | Detected 26390/26532 | Coverage 99.4648%
+Patterns  128/128 | Detected 26417/26532 | Coverage 99.5666%
+CUT REPLAY PASS: 128 patterns
+build/atpg/parallel/cut_replay_tb.sv:70181: $finish called at 640000 (1ps)
+
+
+===== FAULT COVERAGE SUMMARY =====
+cell_types: 57
+combinational_cells: 3705
+patterns: 128
+faults: 26532
+detected: 26417
+undetected: 115
+raw_fault_coverage_percent: 99.56656113372532
+fault_free_verilog_replay: PASS
+PARALLEL STUCK-AT SIMULATION COMPLETE

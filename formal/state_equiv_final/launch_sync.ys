@@ -1,0 +1,17 @@
+read_json formal/state_equiv_final/gold_comb.json
+read_verilog -sv formal/state_equiv_final/launch_sync.sv
+
+hierarchy -check -top launch_sync
+
+flatten -noscopeinfo
+techmap
+opt -full
+
+check -assert
+
+sat -verify -timeout 120 \
+    -set-def-inputs \
+    -prove trigger 0 \
+    -show-inputs \
+    -show-outputs \
+    -dump_vcd formal/state_equiv_final/launch_counterexample.vcd

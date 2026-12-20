@@ -1,0 +1,12 @@
+gold data_q 128 bits mapped to data_q
+gold key_q 128 bits mapped to key_q
+gold key_rcon_q 8 bits mapped to key_rcon_q
+gold fsm_q 4 bits mapped to fsm_q
+gold REGISTER MAPPING PASS
+gate data_q 128 bits mapped to dut.data_q
+gate key_q 128 bits mapped to dut.key_q
+gate key_rcon_q 8 bits mapped to dut.key_rcon_q
+gate fsm_q 4 bits mapped to dut.fsm_q
+gate REGISTER MAPPING PASS
+ALL 268 CORRESPONDING STATE BITS MAPPED
+FORMAL COMBINATIONAL MODELS READY

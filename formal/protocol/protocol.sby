@@ -1,0 +1,21 @@
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+prove: depth 32
+cover: mode cover
+cover: depth 32
+
+[engines]
+prove: abc pdr
+cover: smtbmc z3
+
+[script]
+read_verilog -formal -sv design_formal.sv protocol_tb.sv
+prep -top aes_protocol_formal
+
+[files]
+formal/protocol/design_formal.sv
+formal/protocol/protocol_tb.sv

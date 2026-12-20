@@ -1,0 +1,24 @@
+read_json formal/state_equiv_final/gold_comb.json
+
+hierarchy -check -top gold_comb
+
+techmap
+opt -full
+check -assert
+
+log ===== RESET PROOF =====
+
+sat -verify -timeout 120 \
+    -set-def-inputs \
+    -set nreset 0 \
+    -prove state_next[267:264] 0
+
+log ===== IDLE PROOF =====
+
+sat -verify -timeout 120 \
+    -set-def-inputs \
+    -set nreset 1 \
+    -set data_v_i 0 \
+    -set state_i[267:264] 0 \
+    -prove state_next[267:264] 0 \
+    -prove res_v_o 0

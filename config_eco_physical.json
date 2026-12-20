@@ -1,0 +1,41 @@
+{
+    "DESIGN_NAME": "aes",
+    "VERILOG_FILES": [
+        "dir::design/design.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 50.0,
+    "FP_CORE_UTIL": 40,
+    "RUN_EQY": true,
+    "RUN_LVS": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_KLAYOUT_DRC": true,
+    "CELL_VERILOG_MODELS": [
+        "/foss/pdks/ciel/sky130/versions/18519922fbe66f4bb44388c662ab9bb1daa19f53/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v",
+        "/foss/pdks/ciel/sky130/versions/18519922fbe66f4bb44388c662ab9bb1daa19f53/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+    ],
+    "RUN_POST_GPL_DESIGN_REPAIR": true,
+    "RUN_POST_GRT_DESIGN_REPAIR": false,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "RSZ_CORNERS": [
+        "max_ss_100C_1v60",
+        "min_ff_n40C_1v95",
+        "nom_tt_025C_1v80"
+    ],
+    "DEFAULT_CORNER": "max_ss_100C_1v60",
+    "MAX_TRANSITION_CONSTRAINT": 0.75,
+    "MAX_CAPACITANCE_CONSTRAINT": 0.2,
+    "DESIGN_REPAIR_PRE_PLACEMENT": true,
+    "DESIGN_REPAIR_MAX_WIRE_LENGTH": 100,
+    "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 100,
+    "GRT_DESIGN_REPAIR_RUN_GRT": true,
+    "RUN_POST_GRT_RESIZER_TIMING": false,
+    "RUN_ANTENNA_REPAIR": true,
+    "RUN_DRT": true,
+    "RUN_FILL_INSERTION": true,
+    "RUN_SPEF_EXTRACTION": true,
+    "RUN_MCSTA": true
+}

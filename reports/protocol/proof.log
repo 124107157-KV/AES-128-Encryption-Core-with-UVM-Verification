@@ -1,0 +1,65 @@
+SBY  9:01:04 [build/protocol_prove] Removing directory '/foss/designs/AES128_ASIC/build/protocol_prove'.
+SBY  9:01:04 [build/protocol_prove] Copy '/foss/designs/AES128_ASIC/formal/protocol/design_formal.sv' to '/foss/designs/AES128_ASIC/build/protocol_prove/src/design_formal.sv'.
+SBY  9:01:04 [build/protocol_prove] Copy '/foss/designs/AES128_ASIC/formal/protocol/protocol_tb.sv' to '/foss/designs/AES128_ASIC/build/protocol_prove/src/protocol_tb.sv'.
+SBY  9:01:04 [build/protocol_prove] engine_0: abc pdr
+SBY  9:01:04 [build/protocol_prove] base: starting process "cd build/protocol_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  9:01:04 [build/protocol_prove] base: finished (returncode=0)
+SBY  9:01:04 [build/protocol_prove] prep: starting process "cd build/protocol_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY  9:01:04 [build/protocol_prove] prep: finished (returncode=0)
+SBY  9:01:04 [build/protocol_prove] aig: starting process "cd build/protocol_prove/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY  9:01:05 [build/protocol_prove] aig: Warning: Treating undriven bit aes_protocol_formal.\clk like $anyseq.
+SBY  9:01:05 [build/protocol_prove] aig: Warning: Treating undriven bit aes_protocol_formal.\nreset like $anyseq.
+SBY  9:01:05 [build/protocol_prove] aig: Warning: Treating undriven bit aes_protocol_formal.\data_v_i like $anyseq.
+SBY  9:01:05 [build/protocol_prove] aig: Warning: Treating a total of 3 undriven bits in aes_protocol_formal like $anyseq.
+SBY  9:01:05 [build/protocol_prove] aig: finished (returncode=0)
+SBY  9:01:05 [build/protocol_prove] engine_0: starting process "cd build/protocol_prove; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY  9:01:05 [build/protocol_prove] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY  9:01:05 [build/protocol_prove] engine_0: Warning: The last 4 outputs are interpreted as constraints.
+SBY  9:01:05 [build/protocol_prove] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 239. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  9:01:05 [build/protocol_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  9:01:05 [build/protocol_prove] engine_0: 1 : 0 5                                                                 1     5      0.01 sec  T/O =  0  PRV =  0
+SBY  9:01:05 [build/protocol_prove] engine_0: 2 : 0 17 60                                                            12    43      0.02 sec  T/O =  0  PRV =  0
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 1 in frame 2.
+SBY  9:01:05 [build/protocol_prove] engine_0: 3 : 0 8 8 20 ~42                                                         2    43      0.03 sec  T/O =  0  PRV =  1
+SBY  9:01:05 [build/protocol_prove] engine_0: 4 : 0 8 4 8 20 ~41                                                       3    43      0.04 sec  T/O =  0  PRV =  1
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 0 in frame 4.
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 2 in frame 4.
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 3 in frame 4.
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 4 in frame 4.
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 5 in frame 4.
+SBY  9:01:05 [build/protocol_prove] engine_0: 5 : 0 8 4 2 2 7 ~52                                                      0    43      0.05 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 6 : 0 8 6 5 7 7 10 ~52                                                   9    43      0.06 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 7 : 0 7 3 3 3 4 4 7 ~52                                                  0    43      0.06 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 8 : 0 7 3 3 3 4 4 3 4 ~52                                                0    43      0.07 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 9 : 0 7 3 3 3 4 4 3 3 4 ~52                                              3    43      0.07 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 10 : 0 7 3 3 3 4 4 3 2 2 2 ~52                                            0    43      0.08 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 11 : 0 7 3 3 3 5 5 12 7 7 9 11 ~52                                       13    43      0.09 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 12 : 0 7 3 4 5 6 7 10 12 11 14 14 28 ~53                                 11    43      0.11 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 13 : 0 7 3 4 6 6 9 13 16 13 19 12 23 27 ~53                              18    43      0.12 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 13 : 0 7 3 4 6 6 9 13 16 13 19 12 23 30 ~53                               0    43      0.12 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 14 : 0 7 3 4 3 4 6 10 5 5 8 10 5 8 29 ~53                                 0    43      0.13 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 15 : 0 7 3 4 3 4 6 9 4 5 7 7 5 8 10 19 ~53                                0    43      0.14 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 16 : 0 7 3 4 3 4 6 9 4 5 7 7 5 8 10 9 10 ~53                              0    43      0.14 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 17 : 0 7 3 4 3 4 6 9 4 5 7 7 6 10 13 16 16 35 ~53                        13    43      0.16 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: 18 : 0 7 3 4 3 4 6 8 3 4 6 6 0 0 0 0 0 0 53 ~59                           0    43      0.17 sec  T/O =  0  PRV =  6
+SBY  9:01:05 [build/protocol_prove] engine_0: Proved output 6 in frame -2069079560 (converged).
+SBY  9:01:05 [build/protocol_prove] engine_0: Block =   28  Oblig =   551  Clause =   346  Call =  3676 (sat=60.5%)  Cex =   0  Start =   3
+SBY  9:01:05 [build/protocol_prove] engine_0: SAT solving =     0.06 sec ( 35.35 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: unsat     =     0.01 sec (  2.92 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: sat       =     0.06 sec ( 32.42 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Generalize  =     0.04 sec ( 20.97 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Push clause =     0.02 sec ( 14.42 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Ternary sim =     0.00 sec (  1.64 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Containment =     0.00 sec (  0.26 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: CNF compute =     0.00 sec (  2.37 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: TOTAL       =     0.17 sec (100.00 %)
+SBY  9:01:05 [build/protocol_prove] engine_0: Property proved.  Time =     0.18 sec
+SBY  9:01:05 [build/protocol_prove] engine_0: Counter-example is not available.
+SBY  9:01:05 [build/protocol_prove] engine_0: finished (returncode=0)
+SBY  9:01:05 [build/protocol_prove] engine_0: Status returned by engine: PASS
+SBY  9:01:05 [build/protocol_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  9:01:05 [build/protocol_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  9:01:05 [build/protocol_prove] summary: engine_0 (abc pdr) returned PASS
+SBY  9:01:05 [build/protocol_prove] summary: engine_0 did not produce any traces
+SBY  9:01:05 [build/protocol_prove] DONE (PASS, rc=0)

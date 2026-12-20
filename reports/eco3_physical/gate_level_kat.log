@@ -1,0 +1,4 @@
+VCD info: dumpfile build/aes_eco3_gate_kat.vcd opened for output.
+RESET ABORT PASS
+AES KAT PASS: 130 vectors
+build/aes_eco3_gate_kat.sv:112: $finish called at 85650000 (1ps)

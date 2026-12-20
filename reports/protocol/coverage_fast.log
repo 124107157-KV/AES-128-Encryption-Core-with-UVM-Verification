@@ -1,0 +1,167 @@
+SBY  9:39:51 [build/protocol_cover_fast] Removing directory '/foss/designs/AES128_ASIC/build/protocol_cover_fast'.
+SBY  9:39:51 [build/protocol_cover_fast] Copy '/foss/designs/AES128_ASIC/formal/protocol/design_formal.sv' to '/foss/designs/AES128_ASIC/build/protocol_cover_fast/src/design_formal.sv'.
+SBY  9:39:51 [build/protocol_cover_fast] Copy '/foss/designs/AES128_ASIC/formal/protocol/protocol_tb.sv' to '/foss/designs/AES128_ASIC/build/protocol_cover_fast/src/protocol_tb.sv'.
+SBY  9:39:51 [build/protocol_cover_fast] engine_0: smtbmc z3
+SBY  9:39:51 [build/protocol_cover_fast] base: starting process "cd build/protocol_cover_fast/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  9:39:52 [build/protocol_cover_fast] base: finished (returncode=0)
+SBY  9:39:52 [build/protocol_cover_fast] prep: starting process "cd build/protocol_cover_fast/model; yosys -ql design_prep.log design_prep.ys"
+SBY  9:39:52 [build/protocol_cover_fast] prep: finished (returncode=0)
+SBY  9:39:52 [build/protocol_cover_fast] smt2: starting process "cd build/protocol_cover_fast/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  9:39:52 [build/protocol_cover_fast] smt2: finished (returncode=0)
+SBY  9:39:52 [build/protocol_cover_fast] engine_0: starting process "cd build/protocol_cover_fast; yosys-smtbmc -s z3 --presat -c --noprogress -t 32  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  9:39:52 [build/protocol_cover_fast] engine_0: ##   0:00:00  Solver: z3
+SBY  9:39:52 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 2 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_234)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 3 at aes_protocol_formal: design_formal.sv:454.13-456.33 (_witness_.check_flatten_dut__design_formal_sv_454_cover_226)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 3 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_244)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 3 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_236)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 4 at aes_protocol_formal: protocol_tb.sv:64.13-67.28 (_witness_.check_protocol_tb_sv_64_cover_382)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 4 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_254)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 4 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_246)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 5 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_264)
+SBY  9:39:53 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 5 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_256)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 6 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_274)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 6 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_266)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 7 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_284)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Reached cover statement in step 7 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_276)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 8 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_294)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 8 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_286)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 8..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 9 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_304)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 9 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_296)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 9..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 10 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_314)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 10 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_306)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Checking cover reachability in step 11..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 11 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_324)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Reached cover statement in step 11 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_316)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 11..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 12..
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 12 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_334)
+SBY  9:39:54 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 12 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_326)
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 12..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 13..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 13 at aes_protocol_formal: design_formal.sv:472.21-472.44 (_witness_.check_flatten_dut__design_formal_sv_472_cover_344)
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 13 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_336)
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 13 at aes_protocol_formal: protocol_tb.sv:58.13-58.42 (_witness_.check_protocol_tb_sv_58_cover_378)
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 13..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Reached cover statement in step 14 at aes_protocol_formal: design_formal.sv:474.21-476.41 (_witness_.check_flatten_dut__design_formal_sv_474_cover_346)
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 14..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 15..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:02  Checking cover reachability in step 16..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 17..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 18..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 19..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 20..
+SBY  9:39:55 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 21..
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 22..
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 23..
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 24..
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Checking cover reachability in step 25..
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Reached cover statement in step 25 at aes_protocol_formal: protocol_tb.sv:61.13-61.42 (_witness_.check_protocol_tb_sv_61_cover_380)
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: ##   0:00:03  Status: passed
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: finished (returncode=0)
+SBY  9:39:56 [build/protocol_cover_fast] engine_0: Status returned by engine: pass
+SBY  9:39:56 [build/protocol_cover_fast] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY  9:39:56 [build/protocol_cover_fast] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY  9:39:56 [build/protocol_cover_fast] summary: engine_0 (smtbmc z3) returned pass
+SBY  9:39:56 [build/protocol_cover_fast] summary: cover trace: build/protocol_cover_fast/engine_0/trace0.vcd
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_472_cover_234 at design_formal.sv:472.21-472.44 step 2
+SBY  9:39:56 [build/protocol_cover_fast] summary: cover trace: build/protocol_cover_fast/engine_0/trace1.vcd
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_454_cover_226 at design_formal.sv:454.13-456.33 step 3
+SBY  9:39:56 [build/protocol_cover_fast] summary: cover trace: build/protocol_cover_fast/engine_0/trace10.vcd
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_472_cover_314 at design_formal.sv:472.21-472.44 step 10
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_474_cover_306 at design_formal.sv:474.21-476.41 step 10
+SBY  9:39:56 [build/protocol_cover_fast] summary: cover trace: build/protocol_cover_fast/engine_0/trace11.vcd
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_472_cover_324 at design_formal.sv:472.21-472.44 step 11
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_474_cover_316 at design_formal.sv:474.21-476.41 step 11
+SBY  9:39:56 [build/protocol_cover_fast] summary: cover trace: build/protocol_cover_fast/engine_0/trace12.vcd
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_472_cover_334 at design_formal.sv:472.21-472.44 step 12
+SBY  9:39:56 [build/protocol_cover_fast] summary:   reached cover statement aes_protocol_formal._witness_.check_flatten_dut__design_formal_sv_474_cover_326 at design_formal.sv:474.21-476.41 step 12
+SBY  9:39:56 [build/protocol_cover_fast] summary: and 11 further traces
+SBY  9:39:56 [build/protocol_cover_fast] summary: see build/protocol_cover_fast/PASS for a complete summary
+SBY  9:39:56 [build/protocol_cover_fast] DONE (PASS, rc=0)

@@ -1,0 +1,64 @@
+===== FINAL ASIC INTEGRITY =====
+design/design.sv: OK
+runs/AES_ECO3_20261220_074114/final/nl/aes.nl.v: OK
+runs/AES_ECO3_20261220_074114/final/gds/aes.gds: OK
+runs/AES_ECO3_20261220_074114/final/odb/aes.odb: OK
+runs/AES_ECO3_20261220_074114/final/sdc/aes.sdc: OK
+runs/AES_ECO3_20261220_074114/final/metrics.json: OK
+===== DFT INTEGRITY =====
+build/dft_v2/synth.ys: OK
+build/dft_v2/mux_map.v: OK
+build/dft_v2/aes_pre_scan.v: OK
+build/dft_v2/aes_scan.v: OK
+build/dft_v2/scan_chain.csv: OK
+verification/dft/insert_scan_v2.py: OK
+verification/dft/scan_tb.sv: OK
+verification/dft/aes_functional_wrapper.sv: OK
+===== POWER ARTIFACT INTEGRITY =====
+reports/power/aes_activity.vcd.gz: OK
+verification/power/vectors.txt: OK
+verification/power/aes_power_tb.sv: OK
+build/activity_power.tcl: OK
+===== SDF INTEGRITY =====
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/max_ff_n40C_1v95/aes__max_ff_n40C_1v95.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/max_ss_100C_1v60/aes__max_ss_100C_1v60.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/max_tt_025C_1v80/aes__max_tt_025C_1v80.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/min_ff_n40C_1v95/aes__min_ff_n40C_1v95.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/min_ss_100C_1v60/aes__min_ss_100C_1v60.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/min_tt_025C_1v80/aes__min_tt_025C_1v80.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/nom_ff_n40C_1v95/aes__nom_ff_n40C_1v95.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/nom_ss_100C_1v60/aes__nom_ss_100C_1v60.sdf: OK
+/foss/designs/AES128_ASIC/runs/AES_ECO3_20261220_074114/final/sdf/nom_tt_025C_1v80/aes__nom_tt_025C_1v80.sdf: OK
+===== FAULT COVERAGE =====
+{
+  "cell_types": 57,
+  "combinational_cells": 3705,
+  "patterns": 128,
+  "faults": 26532,
+  "detected": 26417,
+  "undetected": 115,
+  "raw_fault_coverage_percent": 99.56656113372532,
+  "fault_free_verilog_replay": "PASS"
+}===== SCAN REPLAY =====
+SCAN REPLAY 112/128 PASS
+SCAN REPLAY 128/128 PASS
+Patterns replayed: 128
+Scan shifts: 68608
+Functional captures: 128
+Bit comparisons: 50816
+SCAN LOAD CAPTURE UNLOAD PASS
+verification/atpg/scan_replay_tb.sv:148: $finish called at 1032320000 (1ps)
+===== VERIFICATION EVIDENCE INVENTORY =====
+===== ATPG EVIDENCE CHECKSUMS =====
+verification/atpg/parallel_fault_sim.py: OK
+verification/atpg/validate_faults.py: OK
+verification/atpg/scan_replay_tb.sv: OK
+build/atpg/aes_cut.json: OK
+build/atpg/aes_cut.v: OK
+build/atpg/scan_replay/vectors.hex: OK
+reports/atpg/parallel128/patterns.json: OK
+reports/atpg/parallel128/fault_inventory.csv: OK
+reports/atpg/parallel128/summary.json: OK
+reports/atpg/crosscheck/results.csv: OK
+reports/atpg/scan_replay/full.log: OK
+FINAL VERIFICATION EVIDENCE INTEGRITY PASS

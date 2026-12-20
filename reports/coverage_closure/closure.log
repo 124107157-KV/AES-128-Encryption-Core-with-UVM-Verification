@@ -1,0 +1,17 @@
+Original coverage points: 6653
+Matching KAT coverage points: 6653
+Nonmatching KAT records: 1569
+Reset falling-edge hits before: 0
+Reset falling-edge hits after: 1
+
+Remaining uncovered points:
+C 'f/foss/designs/AES128_ASIC/design/design.svl115n26texprpagev_expr/sboxo(t[36]==1 && t[34]==1) => 0htestbench_top.dut.*_sbox
+C 'f/foss/designs/AES128_ASIC/design/design.svl243n17ttogglepagev_toggle/aes_key_first_colorcon_next[0]:0->1htestbench_top.dut.m_ks.aes_key_w3
+C 'f/foss/designs/AES128_ASIC/design/design.svl243n17ttogglepagev_toggle/aes_key_first_colorcon_next[0]:1->0htestbench_top.dut.m_ks.aes_key_w3
+C 'f/foss/designs/AES128_ASIC/design/design.svl327n16ttogglepagev_toggle/aesounused_fsm_sum_msb:0->1htestbench_top.dut
+C 'f/foss/designs/AES128_ASIC/design/design.svl327n16ttogglepagev_toggle/aesounused_fsm_sum_msb:1->0htestbench_top.dut
+
+Total points: 6653
+Covered points: 6648
+Uncovered points: 5
+TARGETED COVERAGE MERGE PASS

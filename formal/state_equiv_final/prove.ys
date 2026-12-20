@@ -1,0 +1,24 @@
+read_json formal/state_equiv_final/gold_comb.json
+read_json formal/state_equiv_final/gate_comb.json
+
+check -assert
+
+miter -equiv -make_outputs -flatten \
+    gold_comb gate_comb state_miter
+
+hierarchy -check -top state_miter
+
+opt -full
+techmap
+opt -full
+
+check -assert
+
+stat
+
+sat -verify -timeout 600 \
+    -set-def-inputs \
+    -prove trigger 0 \
+    -show-inputs \
+    -show-outputs \
+    -dump_vcd formal/state_equiv_final/counterexample.vcd

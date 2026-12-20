@@ -1,0 +1,11 @@
+{
+    "DESIGN_NAME": "aes",
+    "VERILOG_FILES": ["dir::design/design.sv"],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 50.0,
+    "FP_CORE_UTIL": 40,
+    "RUN_EQY": true,
+    "RUN_LVS": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_KLAYOUT_DRC": true
+}

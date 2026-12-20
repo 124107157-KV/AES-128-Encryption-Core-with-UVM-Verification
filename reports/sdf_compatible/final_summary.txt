@@ -1,0 +1,23 @@
+CORNER                     DELAY(ns)  VECTORS STATUS
+max_ss_100C_1v60               3.388      130 PASS
+  Evidence: reports/sdf_compatible/max_ss_100C_1v60.log
+max_tt_025C_1v80               1.825      130 PASS
+  Evidence: reports/sdf_compatible/max_tt_025C_1v80.log
+max_ff_n40C_1v95               1.219      130 PASS
+  Evidence: reports/sdf_debug/local_max_ff_n40C_1v95.log
+nom_ss_100C_1v60               3.294      130 PASS
+  Evidence: reports/sdf_compatible/nom_ss_100C_1v60.log
+nom_tt_025C_1v80               1.766      130 PASS
+  Evidence: reports/sdf_compatible/nom_tt_025C_1v80.log
+nom_ff_n40C_1v95               1.174      130 PASS
+  Evidence: reports/sdf_compatible/nom_ff_n40C_1v95.log
+min_ss_100C_1v60               3.216      130 PASS
+  Evidence: reports/sdf_debug/local_min_ss_100C_1v60.log
+min_tt_025C_1v80               1.721      130 PASS
+  Evidence: reports/sdf_debug/local_min_tt_025C_1v80.log
+min_ff_n40C_1v95               1.142      130 PASS
+  Evidence: reports/sdf_compatible/min_ff_n40C_1v95.log
+
+Corners passed: 9 / 9
+AES vectors passed: 1170 / 1170
+NINE-CORNER SDF PROPAGATION-DELAY VALIDATION PASS

@@ -1,0 +1,30 @@
+read_verilog -sv design/design.sv
+
+hierarchy -check -top aes
+
+synth -top aes -flatten -noabc
+
+dffunmap
+
+dfflibmap -liberty build/dft/sky130_tt.lib
+
+read_liberty -lib build/dft/sky130_tt.lib
+
+# Preserve multiplexer boundaries before ABC.
+techmap -map build/dft_v2/mux_map.v
+
+select -assert-none t:$_MUX_
+
+abc -liberty build/dft/sky130_tt.lib
+
+clean
+
+hierarchy -check -top aes
+
+check -assert
+
+stat -liberty build/dft/sky130_tt.lib
+
+write_verilog -noattr build/dft_v2/aes_pre_scan.v
+
+write_json build/dft_v2/aes_pre_scan.json

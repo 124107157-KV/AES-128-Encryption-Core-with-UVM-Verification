@@ -1,0 +1,17 @@
+[options]
+mode cover
+depth 32
+timeout 180
+
+[engines]
+smtbmc z3
+
+[script]
+read_verilog -formal -sv design_formal.sv protocol_tb.sv
+prep -top aes_protocol_formal -flatten
+opt_clean -purge
+stat
+
+[files]
+formal/protocol/design_formal.sv
+formal/protocol/protocol_tb.sv

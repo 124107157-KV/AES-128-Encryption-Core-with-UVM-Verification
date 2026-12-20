@@ -1,0 +1,30 @@
+# Generated ASIC implementation and build files
+/build/
+/runs/
+/reports/
+/formal/
+
+# Downloaded documentation archive
+/AES128_Technical_Documentation.zip
+
+# Accidental empty file
+/cd
+
+# Simulation artifacts
+*.vcd
+*.vcd.gz
+*.fst
+*.vvp
+*.vpd
+*.wlf
+*.fsdb
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Temporary and crash files
+*.tmp
+*.swp
+core
+core.*

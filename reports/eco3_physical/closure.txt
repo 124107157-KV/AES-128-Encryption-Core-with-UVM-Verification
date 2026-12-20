@@ -1,0 +1,35 @@
+===== PHYSICAL CLOSURE =====
+design__max_slew_violation__count                    0 PASS
+design__max_cap_violation__count                     0 PASS
+design__max_fanout_violation__count                  0 PASS
+timing__setup_vio__count                             0 PASS
+timing__hold_vio__count                              0 PASS
+route__drc_errors                                    0 PASS
+route__antenna_violation__count                      0 PASS
+magic__drc_error__count                              0 PASS
+klayout__drc_error__count                            0 PASS
+design__lvs_error__count                             0 PASS
+design__xor_difference__count                        0 PASS
+
+===== NINE-CORNER VALIDATION =====
+max_ss_100C_1v60 [0, 0, 0, 0, 0] PASS
+max_tt_025C_1v80 [0, 0, 0, 0, 0] PASS
+max_ff_n40C_1v95 [0, 0, 0, 0, 0] PASS
+nom_ss_100C_1v60 [0, 0, 0, 0, 0] PASS
+nom_tt_025C_1v80 [0, 0, 0, 0, 0] PASS
+nom_ff_n40C_1v95 [0, 0, 0, 0, 0] PASS
+min_ss_100C_1v60 [0, 0, 0, 0, 0] PASS
+min_tt_025C_1v80 [0, 0, 0, 0, 0] PASS
+min_ff_n40C_1v95 [0, 0, 0, 0, 0] PASS
+
+===== PPA =====
+design__die__area 165368
+design__instance__count__stdcell 14234
+design__instance__utilization 0.767491
+timing__setup__ws 19.18620694402333
+timing__hold__ws 0.11852613670465147
+timing__setup__tns 0
+timing__hold__tns 0
+power__total 0.25638869404792786
+
+PHYSICAL METRIC CHECK: PASS
